@@ -44,13 +44,13 @@ export default defineConfig({
        use:
     {
       browserName: 'chromium',
-      headless:false,
+    headless: !!process.env.CI,
       screenshot:'on',
      trace:'on',
      video:'on',
   //  viewport:{width:1080,height:720},
   // ...devices['Desktop Chrome'],
-   ...devices['Moto G4 landscape'],
+   //...devices['Moto G4 landscape'],
    // ...devices['Galaxy S III landscape'],
     ignoreHTTPSErrors:true,
    permissions:['geolocation']
