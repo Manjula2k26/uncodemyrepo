@@ -41,6 +41,7 @@ export class RegistrationPage {
         ssn: string,
         username: string,
         password: string,
+        confirmpassword:string
 
     ): Promise<void> {
         await this.FirstName.fill(fname)

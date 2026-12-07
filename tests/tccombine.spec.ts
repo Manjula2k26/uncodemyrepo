@@ -25,7 +25,8 @@ import { customtest as test,expect } from '../fixture/testfixture'
              testdataForregistration.phonenumber,
              testdataForregistration.ssn,
               testdataForregistration.username,
-             testdataForregistration.password)
+             testdataForregistration.password,
+             testdataForregistration.confirmpassword)
         await registerpage.clickOnRegisterbutton()
 
     })
@@ -64,7 +65,8 @@ test('open account @sanity', async ({ page, testdataForregistration }) => {
              testdataForregistration.phonenumber,
              testdataForregistration.ssn,
               testdataForregistration.username,
-             testdataForregistration.password)
+             testdataForregistration.password,
+            testdataForregistration.confirmpassword)
         await registerpage.clickOnRegisterbutton()
    
               // const homepage1=  pomanager.getHomePage()
