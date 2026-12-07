@@ -29,9 +29,9 @@ export const customtest = test.extend<CustomFixtures>({
       zipcode: "12345",
       phonenumber: "1234567898",
       ssn: "1234512345",
-      username: "Tester10",
-      password: "1231",
-      confirmpassword: "1231"
+      username: "Tester11",
+      password: "1000",
+      confirmpassword: "1000"
     });
   }
 });
