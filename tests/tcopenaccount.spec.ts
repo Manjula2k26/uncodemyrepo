@@ -5,7 +5,7 @@ import { HomePage } from '../pageobjects/HomePage'
 import { customtest as test} from "../fixture/testfixture";
 import { RegistrationPage } from '../pageobjects/RegistrationPage'
 
-test('open account', async ({ page, testdataForregistration }) => {
+test('open account @sanity', async ({ page, testdataForregistration }) => {
       const loginpage = new LoginPage(page)
       const openaccountPage = new OpenAccountPage(page)
       const registerpage = new RegistrationPage(page)
